@@ -1,5 +1,10 @@
 [
  {
+  "build": 39,
+  "date": "2026-12-18",
+  "note": "Jumps: pressing jump on the way up now carries you off the lip as a real air, and any landing with the nose down counts. Airs are lighter and faster and never lose ground to the wave. Speed comes easier: more push from the wave, cheaper climbs, bigger pump. If you still fall on a good landing, press the top button on the end screen and paste me the replay."
+ },
+ {
   "build": 38,
   "date": "2026-12-18",
   "note": "If you don't spin, you land. Every time. Go up the face, jump or carve off the lip, flatten out, angle the nose down, re-enter. To spin on purpose: hold the stick back, or let go of carve and press it again in the air with the stick left or right."
@@ -18,10 +23,5 @@
   "build": 35,
   "date": "2026-12-18",
   "note": "Landings: off the lip, the nose only has to point down at all. Pop off without spinning and you land and keep moving; land more vertical to carry more speed. A few up and down carves now build speed fast. Hold carve (R2) or jump at the lip for an air; hold the stick left or right to spin."
- },
- {
-  "build": 34,
-  "date": "2026-12-18",
-  "note": "Runner-style airs. You always ride forward, so steering can't flip after a spin. Jump anywhere with the bottom button and spin by holding the stick left or right (come back round to your riding direction). For a big air, hold carve (R2) or jump as you reach the lip, bring the nose round to straight down, and you ride out forward with your speed."
  }
 ]
