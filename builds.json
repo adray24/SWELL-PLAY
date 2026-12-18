@@ -1,5 +1,10 @@
 [
  {
+  "build": 29,
+  "date": "2026-12-18",
+  "note": "Real surfing. Point the stick where you want to go and work the board up and down the face for speed. Hold carve (R2) to turn harder and blast up the face. In the air spin with L1/R1 (hold carve to spin faster) and land with the nose pointing straight down. After a vertical landing, tap carve at the bottom to carry the speed forward. Pause opens the tuning panel."
+ },
+ {
   "build": 27,
   "date": "2026-12-18",
   "note": "Wave and camera test (no surf physics yet). Stick up/down moves on the face, left/right changes speed, bottom button ollies. Ride up off the lip for a big air. Slow down and the curl catches you."
