@@ -1,5 +1,10 @@
 [
  {
+  "build": 37,
+  "date": "2026-12-18",
+  "note": "Re-entry carries straight through in the direction you were travelling, with no snap and no stutter. Pop off the lip and do nothing, or hold forward or down to angle the nose down: both always land. Spins are deliberate: hold the stick back, or hold carve (R2) with the stick left or right."
+ },
+ {
   "build": 36,
   "date": "2026-12-18",
   "note": "Landings: off the lip, the nose only has to point down at all, and the board follows the arc of the air by itself, so a plain pop lands and keeps moving. Land more vertical for more speed. To spin: let the stick centre once you're in the air, then hold it left or right (carve spins faster). A few up and down carves now build speed fast."
@@ -18,10 +23,5 @@
   "build": 32,
   "date": "2026-12-18",
   "note": "Free-ride start: you begin well ahead of the curl with speed, and hands off the stick you hold pace with the wave. In the air, hold the stick left or right to spin; hold carve (R2) to spin faster. Land nose straight down, then tap carve at the bottom."
- },
- {
-  "build": 29,
-  "date": "2026-12-18",
-  "note": "Real surfing. Point the stick where you want to go and work the board up and down the face for speed. Hold carve (R2) to turn harder and blast up the face. In the air spin with L1/R1 (hold carve to spin faster) and land with the nose pointing straight down. After a vertical landing, tap carve at the bottom to carry the speed forward. Pause opens the tuning panel."
  }
 ]
