@@ -1,5 +1,10 @@
 [
  {
+  "build": 40,
+  "date": "2026-12-22",
+  "note": "Taller wave (15 m) and sections that break out in front of you. Watch for SECTION AHEAD, then either get low and hold tuck (L2) to ride under it in the tube, or jump over it. Standing tall into it clips you. Keyboard works too: WASD steer, Space jump, Shift carve, Ctrl tuck."
+ },
+ {
   "build": 39,
   "date": "2026-12-18",
   "note": "Jumps: pressing jump on the way up now carries you off the lip as a real air, and any landing with the nose down counts. Airs are lighter and faster and never lose ground to the wave. Speed comes easier: more push from the wave, cheaper climbs, bigger pump. If you still fall on a good landing, press the top button on the end screen and paste me the replay."
@@ -18,10 +23,5 @@
   "build": 36,
   "date": "2026-12-18",
   "note": "Landings: off the lip, the nose only has to point down at all, and the board follows the arc of the air by itself, so a plain pop lands and keeps moving. Land more vertical for more speed. To spin: let the stick centre once you're in the air, then hold it left or right (carve spins faster). A few up and down carves now build speed fast."
- },
- {
-  "build": 35,
-  "date": "2026-12-18",
-  "note": "Landings: off the lip, the nose only has to point down at all. Pop off without spinning and you land and keep moving; land more vertical to carry more speed. A few up and down carves now build speed fast. Hold carve (R2) or jump at the lip for an air; hold the stick left or right to spin."
  }
 ]
