@@ -1,5 +1,10 @@
 [
  {
+  "build": 55,
+  "date": "2026-12-23",
+  "note": "Hold left or right in the air to spin (let the stick go first for a right spin); faster take-off spins faster. Tap CARVE near the top for a snap. Pull the stick back toward the wave for a full 360. Hold FLOAT as a section comes up to ride over it."
+ },
+ {
   "build": 54,
   "date": "2026-12-23",
   "note": "Barrels reach back to the foam now, some short, some long. Hold STALL to drop back into one, let go to ride it. You can see yourself through the falling water, and the surfer has a light outline."
@@ -18,10 +23,5 @@
   "build": 48,
   "date": "2026-12-23",
   "note": "The sections ahead are real peaks now: the wave itself stands up and throws both ways, and if you hang back the main wave catches the peak and swallows it. Tuck under it, jump it, or float over it; landing on top of it is fine. Water patterns stay steady when the wave changes size. Touch controls from build 46 are included."
- },
- {
-  "build": 46,
-  "date": "2026-12-23",
-  "note": "On-screen controls for the phone (they hide when a controller is attached): stick under your left thumb, and OLLIE, CARVE, STALL and FLOAT in a diamond on the right. STALL slows you so the wave catches up, and ducks you under a section with no speed loss. Hold FLOAT near the top to ride along the lip and over a section. Comic ink look included."
  }
 ]
