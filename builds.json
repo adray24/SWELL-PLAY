@@ -1,5 +1,10 @@
 [
  {
+  "build": 54,
+  "date": "2026-12-23",
+  "note": "Barrels reach back to the foam now, some short, some long. Hold STALL to drop back into one, let go to ride it. You can see yourself through the falling water, and the surfer has a light outline."
+ },
+ {
   "build": 51,
   "date": "2026-12-23",
   "note": "Clearer water: the horizon and the light show through the wave. New spray: hard turns throw a fan, jumps tear water off the lip, landings splash by the size of your air, and the lip, curl and peaks throw more. Includes build 49: you always get through under a section, a slower start, lower top speed and calmer spins."
@@ -18,10 +23,5 @@
   "build": 46,
   "date": "2026-12-23",
   "note": "On-screen controls for the phone (they hide when a controller is attached): stick under your left thumb, and OLLIE, CARVE, STALL and FLOAT in a diamond on the right. STALL slows you so the wave catches up, and ducks you under a section with no speed loss. Hold FLOAT near the top to ride along the lip and over a section. Comic ink look included."
- },
- {
-  "build": 45,
-  "date": "2026-12-23",
-  "note": "The Comic ink look is in the game: the wave, the curl, the sections that break ahead, spray and sky. The light changes as you go (morning, midday, storm), and the bumpers (L1/R1) switch it by hand, including sunset. Bottom left shows fps and detail %."
  }
 ]
