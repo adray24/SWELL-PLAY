@@ -1,5 +1,10 @@
 [
  {
+  "build": 45,
+  "date": "2026-12-23",
+  "note": "The Comic ink look is in the game: the wave, the curl, the sections that break ahead, spray and sky. The light changes as you go (morning, midday, storm), and the bumpers (L1/R1) switch it by hand, including sunset. Bottom left shows fps and detail %."
+ },
+ {
   "build": 40,
   "date": "2026-12-22",
   "note": "Taller wave (15 m) and sections that break out in front of you. Watch for SECTION AHEAD, then either get low and hold tuck (L2) to ride under it in the tube, or jump over it. Standing tall into it clips you. Keyboard works too: WASD steer, Space jump, Shift carve, Ctrl tuck."
@@ -18,10 +23,5 @@
   "build": 37,
   "date": "2026-12-18",
   "note": "Re-entry carries straight through in the direction you were travelling, with no snap and no stutter. Pop off the lip and do nothing, or hold forward or down to angle the nose down: both always land. Spins are deliberate: hold the stick back, or hold carve (R2) with the stick left or right."
- },
- {
-  "build": 36,
-  "date": "2026-12-18",
-  "note": "Landings: off the lip, the nose only has to point down at all, and the board follows the arc of the air by itself, so a plain pop lands and keeps moving. Land more vertical for more speed. To spin: let the stick centre once you're in the air, then hold it left or right (carve spins faster). A few up and down carves now build speed fast."
  }
 ]
