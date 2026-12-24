@@ -1,5 +1,10 @@
 [
  {
+  "build": 71,
+  "date": "2026-12-24",
+  "note": "The shoulder runs out in a long taper, with lines of swell stacking up behind the wave. You now lie down and paddle at the start, then pop up when you stand. Includes build 67's takeoff."
+ },
+ {
   "build": 67,
   "date": "2026-12-24",
   "note": "New takeoff: you start lying in front of the wave. Press OLLIE to stand up when the marker hits yellow; the better the timing, the faster you start. Also in: 360 needs a clear pull back, ollie pops off floaters, ollies and snaps graded by height."
@@ -18,10 +23,5 @@
   "build": 60,
   "date": "2026-12-24",
   "note": "Sections now show exactly where the lip ends: thick water down to a torn white edge with an ink line, and a see-through veil below it. If you're below that edge, you're safe. Includes build 59's fairer section rule."
- },
- {
-  "build": 59,
-  "date": "2026-12-24",
-  "note": "Sections only knock you off inside the lip as drawn: the safe zone under it is taller and close calls go your way. Ride under it, beside its edges or through the foam freely."
  }
 ]
