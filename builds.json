@@ -1,5 +1,10 @@
 [
  {
+  "build": 60,
+  "date": "2026-12-24",
+  "note": "Sections now show exactly where the lip ends: thick water down to a torn white edge with an ink line, and a see-through veil below it. If you're below that edge, you're safe. Includes build 59's fairer section rule."
+ },
+ {
   "build": 59,
   "date": "2026-12-24",
   "note": "Sections only knock you off inside the lip as drawn: the safe zone under it is taller and close calls go your way. Ride under it, beside its edges or through the foam freely."
@@ -18,10 +23,5 @@
   "build": 54,
   "date": "2026-12-23",
   "note": "Barrels reach back to the foam now, some short, some long. Hold STALL to drop back into one, let go to ride it. You can see yourself through the falling water, and the surfer has a light outline."
- },
- {
-  "build": 51,
-  "date": "2026-12-23",
-  "note": "Clearer water: the horizon and the light show through the wave. New spray: hard turns throw a fan, jumps tear water off the lip, landings splash by the size of your air, and the lip, curl and peaks throw more. Includes build 49: you always get through under a section, a slower start, lower top speed and calmer spins."
  }
 ]
