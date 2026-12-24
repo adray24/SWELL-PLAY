@@ -1,5 +1,10 @@
 [
  {
+  "build": 59,
+  "date": "2026-12-24",
+  "note": "Sections only knock you off inside the lip as drawn: the safe zone under it is taller and close calls go your way. Ride under it, beside its edges or through the foam freely."
+ },
+ {
   "build": 58,
   "date": "2026-12-23",
   "note": "360s are slower and wider (carve tightens them): ride up the face, then pull the stick back toward the wave. Tap CARVE near the top to snap straight down, with more spray the faster and higher you are. In the air, move the stick left or right to spin; let go and the board levels itself; tap again to adjust or hold to spin again."
@@ -18,10 +23,5 @@
   "build": 51,
   "date": "2026-12-23",
   "note": "Clearer water: the horizon and the light show through the wave. New spray: hard turns throw a fan, jumps tear water off the lip, landings splash by the size of your air, and the lip, curl and peaks throw more. Includes build 49: you always get through under a section, a slower start, lower top speed and calmer spins."
- },
- {
-  "build": 49,
-  "date": "2026-12-23",
-  "note": "Under a section you always get through now: STALL tucks you through with no speed loss, and standing you plough through the foam and it only slows you. Only riding high into the thrown lip knocks you off. Slower start that builds, lower top speed, calmer spins (hold CARVE to spin twice as fast)."
  }
 ]
