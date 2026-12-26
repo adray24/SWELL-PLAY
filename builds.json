@@ -1,5 +1,10 @@
 [
  {
+  "build": 91,
+  "date": "2026-12-26",
+  "note": "Hold STALL in the air and the board keeps flipping until you let go. New: press and hold OLLIE again in the air with the stick up for a backflip or down for a front flip; they combine with board flips and grabs."
+ },
+ {
   "build": 90,
   "date": "2026-12-26",
   "note": "Snaps: the board now comes round to face forward easily afterwards and your speed comes back. Reverse snap: press CARVE near the top with the stick even slightly past straight up toward the barrel."
@@ -18,10 +23,5 @@
   "build": 86,
   "date": "2026-12-26",
   "note": "New water: it runs up the face, light comes through the top, the wave reflects in the flats and shades them, and the lip falls with weight. Knobbly rolling foam, spray cloud, glow and film colour. Includes the new surfer and tricks."
- },
- {
-  "build": 76,
-  "date": "2026-12-26",
-  "note": "The surfer moves like a surfer: legs load and spring, head leads the turns, arms follow. Board flips and grabs from build 73 are now drawn, and wipeouts throw you and the board apart."
  }
 ]
