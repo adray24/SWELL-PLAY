@@ -1,5 +1,10 @@
 [
  {
+  "build": 90,
+  "date": "2026-12-26",
+  "note": "Snaps: the board now comes round to face forward easily afterwards and your speed comes back. Reverse snap: press CARVE near the top with the stick even slightly past straight up toward the barrel."
+ },
+ {
   "build": 89,
   "date": "2026-12-26",
   "note": "The surfer catches the sun: a thin lit edge in the colour of the light, gone when you're in the barrel. Includes builds 86 and 88."
@@ -18,10 +23,5 @@
   "build": 76,
   "date": "2026-12-26",
   "note": "The surfer moves like a surfer: legs load and spring, head leads the turns, arms follow. Board flips and grabs from build 73 are now drawn, and wipeouts throw you and the board apart."
- },
- {
-  "build": 73,
-  "date": "2026-12-26",
-  "note": "New: board flips and grabs, and a first score. In the air, press STALL with a direction to flip the board (up kickflip, down heelflip, left shove-it, right 360 flip). Hold FLOAT with a direction to grab. Land before a flip is round and you bail."
  }
 ]
