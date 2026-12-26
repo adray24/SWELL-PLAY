@@ -1,5 +1,10 @@
 [
  {
+  "build": 100,
+  "date": "2026-12-26",
+  "note": "Sections ahead are now part of the lip, no more hills. Clearer water, and a much bigger throw of water on hard snaps. The surfer stays visible at the top of a snap."
+ },
+ {
   "build": 94,
   "date": "2026-12-26",
   "note": "Front and back flips are drawn: hold OLLIE again in the air with the stick up or down, and add a board flip or grab on top. Reverse snaps and the drive out of a snap have their own poses."
@@ -18,10 +23,5 @@
   "build": 89,
   "date": "2026-12-26",
   "note": "The surfer catches the sun: a thin lit edge in the colour of the light, gone when you're in the barrel. Includes builds 86 and 88."
- },
- {
-  "build": 88,
-  "date": "2026-12-26",
-  "note": "Snaps come out a little faster. A snap deep under the curl in the barrel now wipes you out; snap only at the mouth, where the wave is breaking."
  }
 ]
