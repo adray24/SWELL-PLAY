@@ -1,5 +1,10 @@
 [
  {
+  "build": 102,
+  "date": "2026-12-26",
+  "note": "New layout: A ollie (tap for a quick pop, hold and release for a bigger one), X carve / snap / board flip in the air, B stall / grab in the air, Y floater. Hold the stick back or forward in the air to flip. One set spin speed, no auto-levelling."
+ },
+ {
   "build": 100,
   "date": "2026-12-26",
   "note": "Sections ahead are now part of the lip, no more hills. Clearer water, and a much bigger throw of water on hard snaps. The surfer stays visible at the top of a snap."
@@ -18,10 +23,5 @@
   "build": 90,
   "date": "2026-12-26",
   "note": "Snaps: the board now comes round to face forward easily afterwards and your speed comes back. Reverse snap: press CARVE near the top with the stick even slightly past straight up toward the barrel."
- },
- {
-  "build": 89,
-  "date": "2026-12-26",
-  "note": "The surfer catches the sun: a thin lit edge in the colour of the light, gone when you're in the barrel. Includes builds 86 and 88."
  }
 ]
