@@ -1,5 +1,10 @@
 [
  {
+  "build": 103,
+  "date": "2026-12-26",
+  "note": "Front and back flips on the stick now ball you up and turn round your middle. Holding OLLIE sinks you into a deeper crouch before the pop."
+ },
+ {
   "build": 102,
   "date": "2026-12-26",
   "note": "New layout: A ollie (tap for a quick pop, hold and release for a bigger one), X carve / snap / board flip in the air, B stall / grab in the air, Y floater. Hold the stick back or forward in the air to flip. One set spin speed, no auto-levelling."
@@ -18,10 +23,5 @@
   "build": 91,
   "date": "2026-12-26",
   "note": "Hold STALL in the air and the board keeps flipping until you let go. New: press and hold OLLIE again in the air with the stick up for a backflip or down for a front flip; they combine with board flips and grabs."
- },
- {
-  "build": 90,
-  "date": "2026-12-26",
-  "note": "Snaps: the board now comes round to face forward easily afterwards and your speed comes back. Reverse snap: press CARVE near the top with the stick even slightly past straight up toward the barrel."
  }
 ]
