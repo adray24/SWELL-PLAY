@@ -1,5 +1,10 @@
 [
  {
+  "build": 73,
+  "date": "2026-12-26",
+  "note": "New: board flips and grabs, and a first score. In the air, press STALL with a direction to flip the board (up kickflip, down heelflip, left shove-it, right 360 flip). Hold FLOAT with a direction to grab. Land before a flip is round and you bail."
+ },
+ {
   "build": 72,
   "date": "2026-12-26",
   "note": "Snaps now slow you down and the drop out of them adds no speed for a moment, so there is time to bottom turn. Fins-out snaps keep the most speed."
@@ -18,10 +23,5 @@
   "build": 64,
   "date": "2026-12-24",
   "note": "Reshaped wave: peaks stand up steeper, throw from the middle and peel both ways. The face curves at the bottom and sweeps up into the lip. Crisper barrel mouth. Fins out snaps throw the biggest spray. Includes build 61's controls."
- },
- {
-  "build": 61,
-  "date": "2026-12-24",
-  "note": "A 360 needs the stick pulled clearly back. Ollie out of a floater pops you above the lip. Ollies go higher and faster the nearer the lip you pop. Snaps hold the board straight down and come in three grades: under the lip, on the lip, fins out."
  }
 ]
