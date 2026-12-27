@@ -1,5 +1,10 @@
 [
  {
+  "build": 124,
+  "date": "2026-12-27",
+  "note": "Obstacles: rocks, pilings, fishing boats, jet skis, sharks, other surfers and boogie boarders end the run. Seals, dolphins and birds only slow you. A yellow ! at the right edge warns you. Ride over or under them, or ollie."
+ },
+ {
   "build": 117,
   "date": "2026-12-27",
   "note": "Six different kinds of surfer, each with their own stance, movement and board: click the right stick (or V) while riding to change. Breaking sections now peel like a short barrel, and the barrel hides the surfer more."
@@ -18,10 +23,5 @@
   "build": 108,
   "date": "2026-12-27",
   "note": "Drop in from under the lip (quick meter). Snap in the bright water where the lip starts to curl for double points; snap behind the falling lip and you wipe out. Floaters now have a balance meter: lean the stick left or right to keep it centred."
- },
- {
-  "build": 104,
-  "date": "2026-12-26",
-  "note": "Fix: a flip started during an ollie now carries on smoothly when the ollie takes you over the lip. Includes the latest surfer animation (tucked flips, crouch before the ollie)."
  }
 ]
