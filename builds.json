@@ -1,5 +1,10 @@
 [
  {
+  "build": 117,
+  "date": "2026-12-27",
+  "note": "Six different kinds of surfer, each with their own stance, movement and board: click the right stick (or V) while riding to change. Breaking sections now peel like a short barrel, and the barrel hides the surfer more."
+ },
+ {
   "build": 110,
   "date": "2026-12-27",
   "note": "Steer the instant you drop in, finish a snap or land an air. Chain moves within 1.5 s for a combo multiplier. Ride the barrel: a timer counts up and it pays when you come out."
@@ -18,10 +23,5 @@
   "build": 104,
   "date": "2026-12-26",
   "note": "Fix: a flip started during an ollie now carries on smoothly when the ollie takes you over the lip. Includes the latest surfer animation (tucked flips, crouch before the ollie)."
- },
- {
-  "build": 103,
-  "date": "2026-12-26",
-  "note": "Front and back flips on the stick now ball you up and turn round your middle. Holding OLLIE sinks you into a deeper crouch before the pop."
  }
 ]
