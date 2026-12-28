@@ -1,5 +1,10 @@
 [
  {
+  "build": 131,
+  "date": "2026-12-28",
+  "note": "A surf leash streams behind you like a scarf. It gets longer with every move in your combo and reels back in when the combo ends."
+ },
+ {
   "build": 127,
   "date": "2026-12-28",
   "note": "Every run is a new wave: different sections, sizes, barrels, breaking sections and obstacles each time. Pause, then 'Same wave every run', holds it to one wave."
@@ -18,10 +23,5 @@
   "build": 110,
   "date": "2026-12-27",
   "note": "Steer the instant you drop in, finish a snap or land an air. Chain moves within 1.5 s for a combo multiplier. Ride the barrel: a timer counts up and it pays when you come out."
- },
- {
-  "build": 109,
-  "date": "2026-12-27",
-  "note": "The surfer coils at the top of the wave before the drop in. On a floater they lean and windmill their arms as the balance goes, and fall off the front or the back."
  }
 ]
