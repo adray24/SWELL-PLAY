@@ -1,5 +1,10 @@
 [
  {
+  "build": 132,
+  "date": "2026-12-30",
+  "note": "Snap with the stick still pushed up: the board now drops down the wave for a moment before it will turn back up."
+ },
+ {
   "build": 131,
   "date": "2026-12-28",
   "note": "A surf leash streams behind you like a scarf. It gets longer with every move in your combo and reels back in when the combo ends."
@@ -18,10 +23,5 @@
   "build": 117,
   "date": "2026-12-27",
   "note": "Six different kinds of surfer, each with their own stance, movement and board: click the right stick (or V) while riding to change. Breaking sections now peel like a short barrel, and the barrel hides the surfer more."
- },
- {
-  "build": 110,
-  "date": "2026-12-27",
-  "note": "Steer the instant you drop in, finish a snap or land an air. Chain moves within 1.5 s for a combo multiplier. Ride the barrel: a timer counts up and it pays when you come out."
  }
 ]
