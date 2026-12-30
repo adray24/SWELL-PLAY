@@ -1,5 +1,10 @@
 [
  {
+  "build": 139,
+  "date": "2026-12-30",
+  "note": "The breaking lip is round and heavy now, and it dents when you snap through it, then closes up."
+ },
+ {
   "build": 133,
   "date": "2026-12-30",
   "note": "The whole game now runs 5% slower. Flips and spins in the air are as fast as before."
@@ -18,10 +23,5 @@
   "build": 127,
   "date": "2026-12-28",
   "note": "Every run is a new wave: different sections, sizes, barrels, breaking sections and obstacles each time. Pause, then 'Same wave every run', holds it to one wave."
- },
- {
-  "build": 124,
-  "date": "2026-12-27",
-  "note": "Obstacles: rocks, pilings, fishing boats, jet skis, sharks, other surfers and boogie boarders end the run. Seals, dolphins and birds only slow you. A yellow ! at the right edge warns you. Ride over or under them, or ollie."
  }
 ]
