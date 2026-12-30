@@ -1,5 +1,10 @@
 [
  {
+  "build": 154,
+  "date": "2026-12-30",
+  "note": "Title screen: the surfer sits further left, clear of the on-screen buttons. Riding is unchanged."
+ },
+ {
   "build": 152,
   "date": "2026-12-30",
   "note": "New title screen painting, with the controls and how to change surfer over it. Riding is unchanged from build 151."
@@ -18,10 +23,5 @@
   "build": 147,
   "date": "2026-12-30",
   "note": "The surfer moves with more weight: low out of the turn, stretching up the face, winding up under the lip, springing out of turns. Redrawn body, hands, face and hair for all six surfers."
- },
- {
-  "build": 146,
-  "date": "2026-12-30",
-  "note": "Power slides now throw a sheet of spray off the board and leave a wide foam track down the face."
  }
 ]
