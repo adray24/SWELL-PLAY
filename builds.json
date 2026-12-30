@@ -1,5 +1,10 @@
 [
  {
+  "build": 142,
+  "date": "2026-12-30",
+  "note": "Power slide now looks like one: hold the snap button after a snap and the board lies across the wave with the surfer low and leaning back. Let go and they stand up."
+ },
+ {
   "build": 141,
   "date": "2026-12-30",
   "note": "After a snap, keep the snap button held to power slide down the face. Let go to stand up and ride on. Longer slides score more."
@@ -18,10 +23,5 @@
   "build": 132,
   "date": "2026-12-30",
   "note": "Snap with the stick still pushed up: the board now drops down the wave for a moment before it will turn back up."
- },
- {
-  "build": 131,
-  "date": "2026-12-28",
-  "note": "A surf leash streams behind you like a scarf. It gets longer with every move in your combo and reels back in when the combo ends."
  }
 ]
