@@ -1,5 +1,10 @@
 [
  {
+  "build": 158,
+  "date": "2026-12-30",
+  "note": "The power slide is now a layback: hold the snap button after a snap and the surfer lies back into the wave. Stalling squats down with a hand in the water."
+ },
+ {
   "build": 157,
   "date": "2026-12-30",
   "note": "Hold the snap button after a regular snap: the board slides with its nose pointing back at the breaking wave. Let go to stand up and surf on."
@@ -18,10 +23,5 @@
   "build": 152,
   "date": "2026-12-30",
   "note": "New title screen painting, with the controls and how to change surfer over it. Riding is unchanged from build 151."
- },
- {
-  "build": 151,
-  "date": "2026-12-30",
-  "note": "Land a big air and each surfer claims it their own way. They sit low and lean in near the curl, and stand taller out on the shoulder. V or right stick click changes surfer."
  }
 ]
