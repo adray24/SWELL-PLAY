@@ -1,5 +1,10 @@
 [
  {
+  "build": 150,
+  "date": "2026-12-30",
+  "note": "Each of the six surfers has their own snap, barrel stance and air. Comic ink echoes trail behind fast snaps and flips. V or right stick click changes surfer."
+ },
+ {
   "build": 147,
   "date": "2026-12-30",
   "note": "The surfer moves with more weight: low out of the turn, stretching up the face, winding up under the lip, springing out of turns. Redrawn body, hands, face and hair for all six surfers."
@@ -18,10 +23,5 @@
   "build": 141,
   "date": "2026-12-30",
   "note": "After a snap, keep the snap button held to power slide down the face. Let go to stand up and ride on. Longer slides score more."
- },
- {
-  "build": 139,
-  "date": "2026-12-30",
-  "note": "The breaking lip is round and heavy now, and it dents when you snap through it, then closes up."
  }
 ]
