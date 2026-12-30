@@ -1,5 +1,10 @@
 [
  {
+  "build": 161,
+  "date": "2026-12-30",
+  "note": "The board's trail now rides up the face with the water, and a hand dragged in a stall leaves its own trail."
+ },
+ {
   "build": 158,
   "date": "2026-12-30",
   "note": "The power slide is now a layback: hold the snap button after a snap and the surfer lies back into the wave. Stalling squats down with a hand in the water."
@@ -18,10 +23,5 @@
   "build": 154,
   "date": "2026-12-30",
   "note": "Title screen: the surfer sits further left, clear of the on-screen buttons. Riding is unchanged."
- },
- {
-  "build": 152,
-  "date": "2026-12-30",
-  "note": "New title screen painting, with the controls and how to change surfer over it. Riding is unchanged from build 151."
  }
 ]
