@@ -1,5 +1,10 @@
 [
  {
+  "build": 166,
+  "date": "2026-12-30",
+  "note": "Shooting out from under a section now spits mist past you and throws a jet of water off the board, and the surfer lunges forward."
+ },
+ {
   "build": 163,
   "date": "2026-12-30",
   "note": "Duck under a peak section with the stall button and you shoot out the far side with a speed burst."
@@ -18,10 +23,5 @@
   "build": 157,
   "date": "2026-12-30",
   "note": "Hold the snap button after a regular snap: the board slides with its nose pointing back at the breaking wave. Let go to stand up and surf on."
- },
- {
-  "build": 155,
-  "date": "2026-12-30",
-  "note": "The leash is a real leash: ankle to the back of the board, hanging in a loop that opens up as your combo grows."
  }
 ]
