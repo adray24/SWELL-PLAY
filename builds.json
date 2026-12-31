@@ -1,5 +1,10 @@
 [
  {
+  "build": 188,
+  "date": "2026-12-31",
+  "note": "The leash now streams back long and narrow: a combo makes it longer, not rounder."
+ },
+ {
   "build": 187,
   "date": "2026-12-31",
   "note": "Stars and power-ups. Follow the star lines: they show a way to surf each stretch. Life ring = can't fall for 6 s, lightning bolt = faster riding, spins and flips for 6 s."
@@ -18,10 +23,5 @@
   "build": 181,
   "date": "2026-12-31",
   "note": "Other surfers and boogie boarders are real riders now. They carve, spin, throw their arms up as you fly by, and some come off."
- },
- {
-  "build": 178,
-  "date": "2026-12-31",
-  "note": "Every obstacle now has its own wipeout. Hit a rock and the board snaps in two; hit a piling and you hug it and slide down."
  }
 ]
