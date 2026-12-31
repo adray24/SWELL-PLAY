@@ -1,5 +1,10 @@
 [
  {
+  "build": 231,
+  "date": "2026-12-31",
+  "note": "No more hidden speed loss around sections. Wipeouts: the wave keeps breaking and rolls over you, the bottom of the tube crushes you, and the score waits about 3 seconds."
+ },
+ {
   "build": 229,
   "date": "2026-12-31",
   "note": "No more hidden speed loss around sections. Wipeouts: the wave keeps breaking and rolls over you, the bottom of the tube crushes you, and the score waits about 3 seconds."
@@ -18,10 +23,5 @@
   "build": 205,
   "date": "2026-12-31",
   "note": "The surfer is now a real lit 3D body: they shade themselves, shine wet, drip, and throw their own shadow on the wave. All six surfers and the other people in the water. Motion runs every frame."
- },
- {
-  "build": 192,
-  "date": "2026-12-31",
-  "note": "Sharks, dolphins, seals, birds, boats, jet skis, rocks and pilings are now solid, lit bodies: they shade themselves, look wet, and swim and move in 3D."
  }
 ]
