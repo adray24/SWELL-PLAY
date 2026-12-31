@@ -1,5 +1,10 @@
 [
  {
+  "build": 191,
+  "date": "2026-12-31",
+  "note": "Sharks, dolphins, seals, birds, boats, jet skis, rocks and pilings are now solid, lit bodies: they shade themselves, look wet, and swim and move in 3D."
+ },
+ {
   "build": 188,
   "date": "2026-12-31",
   "note": "The leash now streams back long and narrow: a combo makes it longer, not rounder."
@@ -18,10 +23,5 @@
   "build": 184,
   "date": "2026-12-31",
   "note": "Laybacks now cost real speed: the longer you hold the snap button, the slower you come out, and the curl gains on you."
- },
- {
-  "build": 181,
-  "date": "2026-12-31",
-  "note": "Other surfers and boogie boarders are real riders now. They carve, spin, throw their arms up as you fly by, and some come off."
  }
 ]
