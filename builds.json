@@ -1,5 +1,10 @@
 [
  {
+  "build": 171,
+  "date": "2026-12-31",
+  "note": "Moves run into each other now: each surfer's body trails the board and swings back over it in their own way. Press V or click the right stick to compare them."
+ },
+ {
   "build": 168,
   "date": "2026-12-31",
   "note": "The lip no longer bends when you snap. Same spray as before."
@@ -18,10 +23,5 @@
   "build": 161,
   "date": "2026-12-30",
   "note": "The board's trail now rides up the face with the water, and a hand dragged in a stall leaves its own trail."
- },
- {
-  "build": 158,
-  "date": "2026-12-30",
-  "note": "The power slide is now a layback: hold the snap button after a snap and the surfer lies back into the wave. Stalling squats down with a hand in the water."
  }
 ]
