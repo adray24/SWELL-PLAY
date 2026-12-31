@@ -1,5 +1,10 @@
 [
  {
+  "build": 229,
+  "date": "2026-12-31",
+  "note": "No more hidden speed loss around sections. Wipeouts: the wave keeps breaking and rolls over you, the bottom of the tube crushes you, and the score waits about 3 seconds."
+ },
+ {
   "build": 219,
   "date": "2026-12-31",
   "note": "Softer power-ups: the surfer gently pulses red for speed and blue for can't fall, quicker as it runs out. New green one: perfect floater balance for 10 s."
@@ -16,11 +21,6 @@
  },
  {
   "build": 192,
-  "date": "2026-12-31",
-  "note": "Sharks, dolphins, seals, birds, boats, jet skis, rocks and pilings are now solid, lit bodies: they shade themselves, look wet, and swim and move in 3D."
- },
- {
-  "build": 191,
   "date": "2026-12-31",
   "note": "Sharks, dolphins, seals, birds, boats, jet skis, rocks and pilings are now solid, lit bodies: they shade themselves, look wet, and swim and move in 3D."
  }
