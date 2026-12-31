@@ -1,5 +1,10 @@
 [
  {
+  "build": 187,
+  "date": "2026-12-31",
+  "note": "Stars and power-ups. Follow the star lines: they show a way to surf each stretch. Life ring = can't fall for 6 s, lightning bolt = faster riding, spins and flips for 6 s."
+ },
+ {
   "build": 185,
   "date": "2026-12-31",
   "note": "Cloudbreak now has eight objectives that add up over every run: scare 50 birds, avoid 20 jet skis, 2 minutes in the barrel and more. Press the top button on the title to see them."
@@ -18,10 +23,5 @@
   "build": 178,
   "date": "2026-12-31",
   "note": "Every obstacle now has its own wipeout. Hit a rock and the board snaps in two; hit a piling and you hug it and slide down."
- },
- {
-  "build": 175,
-  "date": "2026-12-31",
-  "note": "Obstacles come alive. Sharks circle, then lunge as you come close. Dolphins leap in pods, birds scatter, gulls fly off the pilings, jet skis and boats bounce and leave wakes."
  }
 ]
