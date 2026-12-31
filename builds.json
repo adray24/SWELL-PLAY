@@ -1,5 +1,10 @@
 [
  {
+  "build": 245,
+  "date": "2026-12-31",
+  "note": "Cloudbreak's background changes as you ride: big mountains, coast, palm islands, open sea. The board sits in the water with foam along its edge."
+ },
+ {
   "build": 237,
   "date": "2026-12-31",
   "note": "People and structures wipe you out, wildlife slows you down. A hard turn or snap scares seals, dolphins and birds off."
@@ -18,10 +23,5 @@
   "build": 229,
   "date": "2026-12-31",
   "note": "No more hidden speed loss around sections. Wipeouts: the wave keeps breaking and rolls over you, the bottom of the tube crushes you, and the score waits about 3 seconds."
- },
- {
-  "build": 219,
-  "date": "2026-12-31",
-  "note": "Softer power-ups: the surfer gently pulses red for speed and blue for can't fall, quicker as it runs out. New green one: perfect floater balance for 10 s."
  }
 ]
