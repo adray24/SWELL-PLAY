@@ -1,5 +1,10 @@
 [
  {
+  "build": 265,
+  "date": "2026-12-31",
+  "note": "After a wipeout the stats wait until the whole wave has rolled past you. Press OLLIE to bring them up early."
+ },
+ {
   "build": 245,
   "date": "2026-12-31",
   "note": "Cloudbreak's background changes as you ride: big mountains, coast, palm islands, open sea. The board sits in the water with foam along its edge."
@@ -16,11 +21,6 @@
  },
  {
   "build": 231,
-  "date": "2026-12-31",
-  "note": "No more hidden speed loss around sections. Wipeouts: the wave keeps breaking and rolls over you, the bottom of the tube crushes you, and the score waits about 3 seconds."
- },
- {
-  "build": 229,
   "date": "2026-12-31",
   "note": "No more hidden speed loss around sections. Wipeouts: the wave keeps breaking and rolls over you, the bottom of the tube crushes you, and the score waits about 3 seconds."
  }
