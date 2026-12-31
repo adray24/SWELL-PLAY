@@ -1,5 +1,10 @@
 [
  {
+  "build": 192,
+  "date": "2026-12-31",
+  "note": "Sharks, dolphins, seals, birds, boats, jet skis, rocks and pilings are now solid, lit bodies: they shade themselves, look wet, and swim and move in 3D."
+ },
+ {
   "build": 191,
   "date": "2026-12-31",
   "note": "Sharks, dolphins, seals, birds, boats, jet skis, rocks and pilings are now solid, lit bodies: they shade themselves, look wet, and swim and move in 3D."
@@ -18,10 +23,5 @@
   "build": 185,
   "date": "2026-12-31",
   "note": "Cloudbreak now has eight objectives that add up over every run: scare 50 birds, avoid 20 jet skis, 2 minutes in the barrel and more. Press the top button on the title to see them."
- },
- {
-  "build": 184,
-  "date": "2026-12-31",
-  "note": "Laybacks now cost real speed: the longer you hold the snap button, the slower you come out, and the curl gains on you."
  }
 ]
