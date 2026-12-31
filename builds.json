@@ -1,5 +1,10 @@
 [
  {
+  "build": 219,
+  "date": "2026-12-31",
+  "note": "Softer power-ups: the surfer gently pulses red for speed and blue for can't fall, quicker as it runs out. New green one: perfect floater balance for 10 s."
+ },
+ {
   "build": 218,
   "date": "2026-12-31",
   "note": "Barrel time now counts under the lip and in the mouth of the tube. Deep in the breaking wave, stay low and straight: climb, turn hard or snap there and you go over the falls."
@@ -18,10 +23,5 @@
   "build": 191,
   "date": "2026-12-31",
   "note": "Sharks, dolphins, seals, birds, boats, jet skis, rocks and pilings are now solid, lit bodies: they shade themselves, look wet, and swim and move in 3D."
- },
- {
-  "build": 188,
-  "date": "2026-12-31",
-  "note": "The leash now streams back long and narrow: a combo makes it longer, not rounder."
  }
 ]
