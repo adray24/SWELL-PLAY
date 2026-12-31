@@ -1,5 +1,10 @@
 [
  {
+  "build": 234,
+  "date": "2026-12-31",
+  "note": "Power-ups are easier to see: brighter red, blue and green on the surfer with a soft glow, and the colour stays on between pulses."
+ },
+ {
   "build": 231,
   "date": "2026-12-31",
   "note": "No more hidden speed loss around sections. Wipeouts: the wave keeps breaking and rolls over you, the bottom of the tube crushes you, and the score waits about 3 seconds."
@@ -18,10 +23,5 @@
   "build": 218,
   "date": "2026-12-31",
   "note": "Barrel time now counts under the lip and in the mouth of the tube. Deep in the breaking wave, stay low and straight: climb, turn hard or snap there and you go over the falls."
- },
- {
-  "build": 205,
-  "date": "2026-12-31",
-  "note": "The surfer is now a real lit 3D body: they shade themselves, shine wet, drip, and throw their own shadow on the wave. All six surfers and the other people in the water. Motion runs every frame."
  }
 ]
