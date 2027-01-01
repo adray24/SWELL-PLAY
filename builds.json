@@ -1,5 +1,10 @@
 [
  {
+  "build": 309,
+  "date": "2027-01-01",
+  "note": "The Big Wave Charger moves like your clips, and the board now gets sucked up after you and thrown over the falls."
+ },
+ {
   "build": 308,
   "date": "2027-01-01",
   "note": "The 2020s aerialist now has two kinds of air and two kinds of snap, taking turns. Do a few in a row to see both."
@@ -18,10 +23,5 @@
   "build": 304,
   "date": "2027-01-01",
   "note": "Each surfer has their own strengths now. See the bars on the title screen, then take the Big Wave Charger to Mavericks."
- },
- {
-  "build": 303,
-  "date": "2027-01-01",
-  "note": "New break: Antarctica. Ride right to left under a glacier, thread the icebergs, hop the ice floes and mind the penguins. Pick it on the title screen."
  }
 ]
