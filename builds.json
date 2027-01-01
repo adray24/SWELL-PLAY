@@ -1,5 +1,10 @@
 [
  {
+  "build": 290,
+  "date": "2027-01-01",
+  "note": "The black line along the top of the wave is gone. The edge is now lit water, froth and a soft rim in each break's own water color."
+ },
+ {
   "build": 287,
   "date": "2027-01-01",
   "note": "New break: Huntington Beach at sunset. Pick it on the title screen. A smaller, softer red and orange wave with three piers to shoot or jump, old pilings, and a crowd to weave through: surfers, paddlers, paddleboarders, swim buoys and pelicans. It has its own 8 challenges."
@@ -18,10 +23,5 @@
   "build": 245,
   "date": "2026-12-31",
   "note": "Cloudbreak's background changes as you ride: big mountains, coast, palm islands, open sea. The board sits in the water with foam along its edge."
- },
- {
-  "build": 237,
-  "date": "2026-12-31",
-  "note": "People and structures wipe you out, wildlife slows you down. A hard turn or snap scares seals, dolphins and birds off."
  }
 ]
