@@ -1,5 +1,10 @@
 [
  {
+  "build": 335,
+  "date": "2027-01-01",
+  "note": "More mist in the barrel. Come out from under a peak section and the tube spits a cloud past you. The falling water hides you 5% more."
+ },
+ {
   "build": 333,
   "date": "2027-01-01",
   "note": "New break: Mullaghmore, Ireland. A 20 m emerald slab, sized between Mavericks and Cloudbreak. Ride high over the dry ledges and trawlers, and stay clear of the boils, which drag you down the face."
@@ -18,10 +23,5 @@
   "build": 325,
   "date": "2027-01-01",
   "note": "Water upgrades: glassy and windy patches, land and surfer reflected, mist in the barrel, cloud shadows."
- },
- {
-  "build": 322,
-  "date": "2027-01-01",
-  "note": "Detail should hold 100% through the takeoff. Same look as 319."
  }
 ]
