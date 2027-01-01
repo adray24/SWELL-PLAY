@@ -1,5 +1,10 @@
 [
  {
+  "build": 311,
+  "date": "2027-01-01",
+  "note": "The 1980s contest surfer now has the movement from your three clips. The 1990s one is back to how they were until their own clips come."
+ },
+ {
   "build": 310,
   "date": "2027-01-01",
   "note": "The 1990s new-school surfer moves like your clips: folds small at the bottom, springs up the face, sits low and slides the tail. Snaps and airs each come two ways."
@@ -18,10 +23,5 @@
   "build": 307,
   "date": "2027-01-01",
   "note": "The 2020s aerialist surfs like your clip. Pick them on the title screen, then go for a big air and a spin."
- },
- {
-  "build": 306,
-  "date": "2027-01-01",
-  "note": "The 1970s soul carver surfs like your two clips. Pick them on the title screen, then try a big bottom turn into a snap, and a floater."
  }
 ]
