@@ -1,5 +1,10 @@
 [
  {
+  "build": 371,
+  "date": "2027-01-01",
+  "note": "Method grab: hold stall in the air, stick up or still, and the board comes right up behind you. Paddlers and paddleboarders you hit go over the falls too."
+ },
+ {
   "build": 370,
   "date": "2027-01-01",
   "note": "Run into another surfer or boogie boarder and they get sucked over the falls too, boards and all."
@@ -18,10 +23,5 @@
   "build": 365,
   "date": "2027-01-01",
   "note": "Wipeouts: the surfer gets sucked up and over the falls too, in every kind of fall, with the board right behind."
- },
- {
-  "build": 364,
-  "date": "2027-01-01",
-  "note": "Callouts while riding are smaller, level, and sit at the top of the screen, clear of the wave."
  }
 ]
