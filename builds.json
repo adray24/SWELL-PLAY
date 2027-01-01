@@ -1,5 +1,10 @@
 [
  {
+  "build": 367,
+  "date": "2027-01-01",
+  "note": "Airs are clean: no more green circle or line. Stars in the barrel sit behind the falling water, and stars are a little smaller and see-through."
+ },
+ {
   "build": 365,
   "date": "2027-01-01",
   "note": "Wipeouts: the surfer gets sucked up and over the falls too, in every kind of fall, with the board right behind."
@@ -18,10 +23,5 @@
   "build": 361,
   "date": "2027-01-01",
   "note": "Surfers in motion: no more jerk at the bottom of a drop, they work the board on the way up, snaps bite harder, and each keeps their own shape in the air."
- },
- {
-  "build": 358,
-  "date": "2027-01-01",
-  "note": "Same as 356, with the speed test fixed. Find it at the bottom of this page."
  }
 ]
