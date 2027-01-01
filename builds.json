@@ -1,5 +1,10 @@
 [
  {
+  "build": 349,
+  "date": "2027-01-01",
+  "note": "Less work for the phone every frame, same look: about 10% less code time. The speed test now rides by itself."
+ },
+ {
   "build": 344,
   "date": "2027-01-01",
   "note": "Bug sweep: no more jump when a hop clears the lip, sections pay once, every penguin is drawn, and the touch buttons get you home from pause and results."
@@ -18,10 +23,5 @@
   "build": 339,
   "date": "2027-01-01",
   "note": "Fixed a hard step in the lip as you come out of a peak section."
- },
- {
-  "build": 338,
-  "date": "2027-01-01",
-  "note": "Faster where sections spit you out, with all the mist kept. Copy buttons for tuning and replays now work."
  }
 ]
