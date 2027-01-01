@@ -1,5 +1,10 @@
 [
  {
+  "build": 298,
+  "date": "2027-01-01",
+  "note": "No more black line on the curling lip: it has the same soft edge as the rest of the wave"
+ },
+ {
   "build": 297,
   "date": "2027-01-01",
   "note": "Runs lighter, same look. Ride each break and read the detail % at the bottom left: is it back to 100%?"
@@ -18,10 +23,5 @@
   "build": 287,
   "date": "2027-01-01",
   "note": "New break: Huntington Beach at sunset. Pick it on the title screen. A smaller, softer red and orange wave with three piers to shoot or jump, old pilings, and a crowd to weave through: surfers, paddlers, paddleboarders, swim buoys and pelicans. It has its own 8 challenges."
- },
- {
-  "build": 273,
-  "date": "2026-12-31",
-  "note": "New: pick your surfer and your break on the title screen (left and right between the cards, up and down to change, or tap the arrows). And a new break: Mavericks, dark and heavy, with a bigger wave, giant barrels and its own challenges."
  }
 ]
