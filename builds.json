@@ -1,5 +1,10 @@
 [
  {
+  "build": 310,
+  "date": "2027-01-01",
+  "note": "The 1990s new-school surfer moves like your clips: folds small at the bottom, springs up the face, sits low and slides the tail. Snaps and airs each come two ways."
+ },
+ {
   "build": 309,
   "date": "2027-01-01",
   "note": "The Big Wave Charger moves like your clips, and the board now gets sucked up after you and thrown over the falls."
@@ -18,10 +23,5 @@
   "build": 306,
   "date": "2027-01-01",
   "note": "The 1970s soul carver surfs like your two clips. Pick them on the title screen, then try a big bottom turn into a snap, and a floater."
- },
- {
-  "build": 304,
-  "date": "2027-01-01",
-  "note": "Each surfer has their own strengths now. See the bars on the title screen, then take the Big Wave Charger to Mavericks."
  }
 ]
