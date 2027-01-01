@@ -1,5 +1,10 @@
 [
  {
+  "build": 314,
+  "date": "2027-01-01",
+  "note": "After any wipeout the wave now takes your board up and over the falls. The leash is much thinner. Held laybacks brake harder (from 312)."
+ },
+ {
   "build": 312,
   "date": "2027-01-01",
   "note": "Hold a layback: it now stalls you in place, sliding about 45% less far down the face."
@@ -18,10 +23,5 @@
   "build": 309,
   "date": "2027-01-01",
   "note": "The Big Wave Charger moves like your clips, and the board now gets sucked up after you and thrown over the falls."
- },
- {
-  "build": 308,
-  "date": "2027-01-01",
-  "note": "The 2020s aerialist now has two kinds of air and two kinds of snap, taking turns. Do a few in a row to see both."
  }
 ]
