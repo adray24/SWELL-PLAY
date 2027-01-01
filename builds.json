@@ -1,5 +1,10 @@
 [
  {
+  "build": 303,
+  "date": "2027-01-01",
+  "note": "New break: Antarctica. Ride right to left under a glacier, thread the icebergs, hop the ice floes and mind the penguins. Pick it on the title screen."
+ },
+ {
   "build": 302,
   "date": "2027-01-01",
   "note": "Softer outlines on the white foam and the flying drops, in the water's own color"
@@ -18,10 +23,5 @@
   "build": 297,
   "date": "2027-01-01",
   "note": "Runs lighter, same look. Ride each break and read the detail % at the bottom left: is it back to 100%?"
- },
- {
-  "build": 291,
-  "date": "2027-01-01",
-  "note": "Backgrounds are bigger and closer on all three waves, and little puffs of spray blow off the top of the wave"
  }
 ]
