@@ -1,5 +1,10 @@
 [
  {
+  "build": 287,
+  "date": "2027-01-01",
+  "note": "New break: Huntington Beach at sunset. Pick it on the title screen. A smaller, softer red and orange wave with three piers to shoot or jump, old pilings, and a crowd to weave through: surfers, paddlers, paddleboarders, swim buoys and pelicans. It has its own 8 challenges."
+ },
+ {
   "build": 273,
   "date": "2026-12-31",
   "note": "New: pick your surfer and your break on the title screen (left and right between the cards, up and down to change, or tap the arrows). And a new break: Mavericks, dark and heavy, with a bigger wave, giant barrels and its own challenges."
@@ -18,10 +23,5 @@
   "build": 237,
   "date": "2026-12-31",
   "note": "People and structures wipe you out, wildlife slows you down. A hard turn or snap scares seals, dolphins and birds off."
- },
- {
-  "build": 234,
-  "date": "2026-12-31",
-  "note": "Power-ups are easier to see: brighter red, blue and green on the surfer with a soft glow, and the colour stays on between pulses."
  }
 ]
