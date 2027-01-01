@@ -1,5 +1,10 @@
 [
  {
+  "build": 312,
+  "date": "2027-01-01",
+  "note": "Hold a layback: it now stalls you in place, sliding about 45% less far down the face."
+ },
+ {
   "build": 311,
   "date": "2027-01-01",
   "note": "The 1980s contest surfer now has the movement from your three clips. The 1990s one is back to how they were until their own clips come."
@@ -18,10 +23,5 @@
   "build": 308,
   "date": "2027-01-01",
   "note": "The 2020s aerialist now has two kinds of air and two kinds of snap, taking turns. Do a few in a row to see both."
- },
- {
-  "build": 307,
-  "date": "2027-01-01",
-  "note": "The 2020s aerialist surfs like your clip. Pick them on the title screen, then go for a big air and a spin."
  }
 ]
