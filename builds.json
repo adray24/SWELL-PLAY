@@ -1,5 +1,10 @@
 [
  {
+  "build": 344,
+  "date": "2027-01-01",
+  "note": "Bug sweep: no more jump when a hop clears the lip, sections pay once, every penguin is drawn, and the touch buttons get you home from pause and results."
+ },
+ {
   "build": 341,
   "date": "2027-01-01",
   "note": "Cleaner barrels: no more pale patches, straight edges or jagged light shafts inside the tube."
@@ -18,10 +23,5 @@
   "build": 338,
   "date": "2027-01-01",
   "note": "Faster where sections spit you out, with all the mist kept. Copy buttons for tuning and replays now work."
- },
- {
-  "build": 336,
-  "date": "2027-01-01",
-  "note": "Can't Fall is now saves you stack: hold up to three, each takes one hit from something that moves (surfers, jet skis, boats, sharks, killer whales). No help against the wave, a fall, ice or anything fixed."
  }
 ]
