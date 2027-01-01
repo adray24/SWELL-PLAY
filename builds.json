@@ -1,5 +1,10 @@
 [
  {
+  "build": 317,
+  "date": "2027-01-01",
+  "note": "Layback: a little more slide down the face again, between the last two builds."
+ },
+ {
   "build": 316,
   "date": "2027-01-01",
   "note": "At the end of a wipeout the surfer and the board are buried in the white water instead of floating on top of it."
@@ -18,10 +23,5 @@
   "build": 311,
   "date": "2027-01-01",
   "note": "The 1980s contest surfer now has the movement from your three clips. The 1990s one is back to how they were until their own clips come."
- },
- {
-  "build": 310,
-  "date": "2027-01-01",
-  "note": "The 1990s new-school surfer moves like your clips: folds small at the bottom, springs up the face, sits low and slides the tail. Snaps and airs each come two ways."
  }
 ]
