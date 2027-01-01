@@ -1,5 +1,10 @@
 [
  {
+  "build": 384,
+  "date": "2027-01-01",
+  "note": "Watch the best of your ride again: on the results, press the left button (CARVE) for up to three of your biggest scoring runs of moves, from closer cameras and new angles, with the best move in slow motion."
+ },
+ {
   "build": 377,
   "date": "2027-01-01",
   "note": "Flat spins on L1 and R1 in the air, a rodeo when you flip at the same time. In a floater L1 and R1 turn you sideways, and long floaters get harder and slower. The soul carver and the big wave charger hold their rail in a carving 360."
@@ -18,10 +23,5 @@
   "build": 368,
   "date": "2027-01-01",
   "note": "Objectives start fresh at every break with each new build, from this one on. Your surfer, break and tuning are kept."
- },
- {
-  "build": 367,
-  "date": "2027-01-01",
-  "note": "Airs are clean: no more green circle or line. Stars in the barrel sit behind the falling water, and stars are a little smaller and see-through."
  }
 ]
