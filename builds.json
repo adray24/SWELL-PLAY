@@ -1,5 +1,10 @@
 [
  {
+  "build": 325,
+  "date": "2027-01-01",
+  "note": "Water upgrades: glassy and windy patches, land and surfer reflected, mist in the barrel, cloud shadows."
+ },
+ {
   "build": 322,
   "date": "2027-01-01",
   "note": "Detail should hold 100% through the takeoff. Same look as 319."
@@ -18,10 +23,5 @@
   "build": 317,
   "date": "2027-01-01",
   "note": "Layback: a little more slide down the face again, between the last two builds."
- },
- {
-  "build": 316,
-  "date": "2027-01-01",
-  "note": "At the end of a wipeout the surfer and the board are buried in the white water instead of floating on top of it."
  }
 ]
