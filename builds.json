@@ -1,5 +1,10 @@
 [
  {
+  "build": 333,
+  "date": "2027-01-01",
+  "note": "New break: Mullaghmore, Ireland. A 20 m emerald slab, sized between Mavericks and Cloudbreak. Ride high over the dry ledges and trawlers, and stay clear of the boils, which drag you down the face."
+ },
+ {
   "build": 329,
   "date": "2027-01-01",
   "note": "Huntington is bigger, so snaps no longer run into the bottom. It's still the smallest wave. Cloudbreak is now a little bigger than Backdoor."
@@ -18,10 +23,5 @@
   "build": 322,
   "date": "2027-01-01",
   "note": "Detail should hold 100% through the takeoff. Same look as 319."
- },
- {
-  "build": 319,
-  "date": "2027-01-01",
-  "note": "Peak sections blend into the wave, and hard snaps tear the lip and carve the face."
  }
 ]
