@@ -1,5 +1,10 @@
 [
  {
+  "build": 356,
+  "date": "2027-01-01",
+  "note": "Surfers, second round: gold-tipped twists for the 2020s, drop knee turns for the 1960s, tail slides for the 1990s."
+ },
+ {
   "build": 353,
   "date": "2027-01-01",
   "note": "New looks for all six surfers: bolder outfits, hair, boards and attitude. Let go of the stick on a clean wall and watch what each one does."
@@ -18,10 +23,5 @@
   "build": 341,
   "date": "2027-01-01",
   "note": "Cleaner barrels: no more pale patches, straight edges or jagged light shafts inside the tube."
- },
- {
-  "build": 340,
-  "date": "2027-01-01",
-  "note": "Peak sections now spit much harder: a two-pulse blast that swallows you for half a second, then clears."
  }
 ]
